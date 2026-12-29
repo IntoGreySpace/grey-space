@@ -1,7 +1,7 @@
 codeberg.org/go-pdf/fpdf v0.11.1 h1:U8+coOTDVLxHIXZgGvkfQEi/q0hYHYvEHFuGNX2GzGs=
 codeberg.org/go-pdf/fpdf v0.11.1/go.mod h1:Y0DGRAdZ0OmnZPvjbMp/1bYxmIPxm0ws4tfoPOc4LjU=
-cogentcore.org/core v0.5.73 h1:cR40IjEigz6fyGdIFniAJ2Sf6QdrMNF/W5ggqdnNqm8=
-cogentcore.org/core v0.5.73/go.mod h1:/T28DNqIZ7hD8/XKrC+QVLocOJuhjS7FdUj3PWKf3EQ=
+cogentcore.org/core v0.5.74 h1:8cv6l8gwYE0A/3NOJ7oo9Xm0VKjll3cd9ZpOmv+CbNE=
+cogentcore.org/core v0.5.74/go.mod h1:/T28DNqIZ7hD8/XKrC+QVLocOJuhjS7FdUj3PWKf3EQ=
 git.sr.ht/~sbinet/overlayfs v0.1.1 h1:HvCHXT1cs8RMSjNLQXxPPosB2hgR3tRC8RniH0f3ESg=
 git.sr.ht/~sbinet/overlayfs v0.1.1/go.mod h1:TmrIWKlxyPJJ7vchTqk85DUcW6IDsIa7ONLvSGIw438=
 github.com/Bios-Marcel/wastebasket/v2 v2.0.3 h1:TkoDPcSqluhLGE+EssHu7UGmLgUEkWg7kNyHyyJ3Q9g=

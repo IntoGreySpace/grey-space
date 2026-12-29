@@ -2,7 +2,7 @@ module github.com/IntoGreySpace/grey-space
 
 go 1.27.0
 
-require cogentcore.org/core v0.5.73
+require cogentcore.org/core v0.5.74
 
 require (
 	github.com/Bios-Marcel/wastebasket/v2 v2.0.3 // indirect
